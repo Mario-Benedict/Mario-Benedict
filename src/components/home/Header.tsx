@@ -34,9 +34,9 @@ const Header = ({ className, id }: HeaderProps) => {
     <header
       id={id}
       className={cslx(
-        'flex justify-between items-center sticky top-0 inset-x-0 px-12 py-5 z-10 gap-6',
+        'flex justify-between items-center sticky top-0 inset-x-0 px-12 py-5 z-50 gap-6 bg-white',
         'transition-all duration-300 ease-in-out',
-        popUp && 'backdrop-blur-md bg-white/80 shadow',
+        popUp && 'shadow',
         className,
       )}
     >
