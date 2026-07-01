@@ -4,12 +4,12 @@ import BaseProps from '@/types/BaseProps';
 import PageSection from '../shared/PageSection';
 import Image from 'next/image';
 
-import golang from '@/public/images/icons/golang.svg';
-import typescript from '@/public/images/icons/typescript.svg';
-import cProgramming from '@/public/images/icons/c.svg';
-import python from '@/public/images/icons/python.svg';
-import rust from '@/public/images/icons/rust.svg';
-import solidity from '@/public/images/icons/solidity.svg';
+import golang from '@/public/icons/golang.svg';
+import typescript from '@/public/icons/typescript.svg';
+import cProgramming from '@/public/icons/c.svg';
+import python from '@/public/icons/python.svg';
+import rust from '@/public/icons/rust.svg';
+import solidity from '@/public/icons/solidity.svg';
 
 export type IntroductionProps = BaseProps;
 
@@ -34,9 +34,8 @@ const Introduction = (props: IntroductionProps) => {
           <h4 className='mt-4 text-lg md:text-xl text-darkgrey font-bold'>Cyber Security Enthusiast | Software Engineer</h4>
 
           <p className='mt-4 text-base md:text-lg text-lightgrey'>
-            I&apos;m a software engineer with experience in building web applications and APIs based in
-            Jakarta, Indonesia. I&apos;m passionate about learning new technologies and building software
-            that solves real-world problems.
+            I build web applications and APIs, based in Jakarta. I pick up new tools when they
+            actually change how something gets built.
           </p>
         </div>
 

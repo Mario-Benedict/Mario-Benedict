@@ -4,10 +4,7 @@ import BaseProps from '@/types/BaseProps';
 
 import cslx from 'clsx';
 
-import { FiHome, FiImage } from 'react-icons/fi';
-import { LuUser2 } from 'react-icons/lu';
-import { FaRegFileAlt, FaTimes } from 'react-icons/fa';
-import { MdOutlineMessage } from 'react-icons/md';
+import { Briefcase, Home, Mail, User } from 'react-feather';
 import { useEffect, useState } from 'react';
 import useWindowEvent from '@/hooks/useWindowEvent';
 
@@ -44,33 +41,25 @@ const Header = ({ className, id }: HeaderProps) => {
         Mario Benedict
       </a>
 
-      <nav className='hidden md:flex justify-end font-semibold text-lg gap-8'>
-        <a href='#home'>
-          <div className='flex gap-2 justify-center items-center'>
-            <FiHome />
-            <span>Home</span>
-          </div>
+      <nav className='hidden md:flex justify-end font-semibold text-base gap-8'>
+        <a href='#home' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>
+          <Home size={15} />
+          <span>Home</span>
         </a>
 
-        <a href='#about'>
-          <div className="flex gap-2 justify-center items-center">
-            <LuUser2 />
-            <span>About</span>
-          </div>
+        <a href='#about' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>
+          <User size={15} />
+          <span>About</span>
         </a>
 
-        <a href='#portfolio'>
-          <div className="flex gap-2 justify-center items-center">
-            <FiImage />
-            <span>Portfolio</span>
-          </div>
+        <a href='#portfolio' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>
+          <Briefcase size={15} />
+          <span>Portfolio</span>
         </a>
 
-        <a href='#contact'>
-          <div className="flex gap-2 justify-center items-center">
-            <MdOutlineMessage />
-            <span>Contact</span>
-          </div>
+        <a href='#contact' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>
+          <Mail size={15} />
+          <span>Contact</span>
         </a>
       </nav>
     </header>

@@ -12,7 +12,7 @@ const Contact = ({id, className}: ContactProps) => {
       <div className="container mx-auto px-6">
         <h2 className="text-3xl font-bold text-center mb-6">Get in Touch</h2>
         <p className="text-center text-gray-600 mb-8 text-xl">
-          Have a project in mind or just want to say hi? Feel free to reach out!
+          Got a project in mind or just want to say hi? Drop me a message.
         </p>
 
         <div className="flex flex-row justify-center items-center gap-6 mt-8 select-none">

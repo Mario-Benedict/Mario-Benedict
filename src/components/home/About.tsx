@@ -34,14 +34,16 @@ const About = ({ id, className }: AboutProps) => {
       </h2>
 
       <PageSection className="relative text-lg sm:text-xl md:text-2xl z-10 space-y-6">
-        <div>
-          <p className="text-gray-800 mt-4 leading-relaxed">
-            I am a software engineer with a strong focus on backend development. I am passionate about building
-            scalable and efficient systems that power web applications and APIs. In addition to my backend expertise, I am
-            also a cybersecurity enthusiast, constantly exploring the latest trends and techniques to enhance security
-            across all layers of technology.
+          <p className="text-gray-800 leading-relaxed">
+            I&apos;m a software engineer based in Jakarta. My main focus is the backend: APIs, services,
+            the infrastructure that keeps things running. I work across the stack when needed, but the
+            server side is where most of my time goes.
           </p>
-        </div>
+          <p className="text-gray-800 leading-relaxed">
+            Lately I&apos;ve been paying attention to how systems hold together at scale. Splitting services,
+            choosing the right storage, cloud deployments. Security fits into that thinking too.
+            I try to build it in from the start.
+          </p>
       </PageSection>
     </section>
   );
