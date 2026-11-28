@@ -1,7 +1,7 @@
-import BaseProps from "@/types/BaseProps"
-import PageSection from "../shared/PageSection"
-import clsx from "clsx"
-import PopupLink from "../shared/PopupLink"
+import BaseProps from '@/types/BaseProps';
+import PageSection from '@/components/shared/PageSection';
+import clsx from 'clsx';
+import PopupLink from '@/components/shared/PopupLink';
 import { GitHub, Linkedin, Mail } from 'react-feather';
 
 export type ContactProps = BaseProps

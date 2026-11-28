@@ -3,8 +3,8 @@ import { GitHub } from 'react-feather';
 import clsx from 'clsx';
 
 import BaseProps from '@/types/BaseProps';
-import PageSection from '../shared/PageSection';
-import PopupLink from '../shared/PopupLink';
+import PageSection from '@/components/shared/PageSection';
+import PopupLink from '@/components/shared/PopupLink';
 
 export type ResearchProps = BaseProps;
 

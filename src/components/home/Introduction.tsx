@@ -1,7 +1,7 @@
 import portrait from '@/public/images/portrait.png';
 
 import BaseProps from '@/types/BaseProps';
-import PageSection from '../shared/PageSection';
+import PageSection from '@/components/shared/PageSection';
 import Image from 'next/image';
 
 import golang from '@/public/icons/golang.svg';

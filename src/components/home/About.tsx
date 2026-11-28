@@ -4,7 +4,7 @@ import useWindowEvent from '@/hooks/useWindowEvent';
 import BaseProps from '@/types/BaseProps';
 import clsx from 'clsx';
 import { useEffect, useRef, useState } from 'react';
-import PageSection from '../shared/PageSection';
+import PageSection from '@/components/shared/PageSection';
 
 export type AboutProps = BaseProps;
 

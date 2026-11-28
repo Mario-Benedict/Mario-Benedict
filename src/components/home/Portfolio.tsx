@@ -7,8 +7,8 @@ import Image, { StaticImageData } from 'next/image';
 import clsx from 'clsx';
 
 import BaseProps from '@/types/BaseProps';
-import PageSection from '../shared/PageSection';
-import PopupLink from '../shared/PopupLink';
+import PageSection from '@/components/shared/PageSection';
+import PopupLink from '@/components/shared/PopupLink';
 
 import porto1 from '@/public/images/portfolio/porto1.png';
 import porto2 from '@/public/images/portfolio/porto2.png';
@@ -25,7 +25,7 @@ type GithubRepo = {
   url: string;
 };
 
-type ProjectCategory = 'Web' | 'Mobile' | 'Backend & API' | 'AI & ML';
+type ProjectCategory = 'Web' | 'Mobile' | 'Backend & Systems' | 'AI & ML';
 
 type CodeLine = {
   prefix?: string;
@@ -53,14 +53,14 @@ const FILTER_TABS: ('All' | ProjectCategory)[] = [
   'All',
   'Web',
   'Mobile',
-  'Backend & API',
+  'Backend & Systems',
   'AI & ML',
 ];
 
 const projects: Project[] = [
   {
     title: 'Zeno',
-    categories: ['Web', 'Backend & API', 'AI & ML'],
+    categories: ['Web', 'Backend & Systems', 'AI & ML'],
     description:
       'A project workspace app that puts kanban boards, team chat, collaborative notes, calendar conflict checks, and a Gemini assistant in one place. Built with Laravel, Inertia, and React, backed by MySQL, MongoDB for AI chat history, and Laravel Reverb for real-time updates.',
     tags: [
@@ -79,7 +79,7 @@ const projects: Project[] = [
   },
   {
     title: 'Lingulu',
-    categories: ['Web', 'Backend & API', 'AI & ML'],
+    categories: ['Web', 'Backend & Systems', 'AI & ML'],
     description:
       'An English language learning platform across three repos: Spring Boot backend, React/TypeScript frontend, and a Python pronunciation scorer using Wav2Vec2. It runs on AWS with S3 for media, PostgreSQL, MongoDB, and Redis.',
     tags: [
@@ -117,6 +117,23 @@ const projects: Project[] = [
     tags: ['Python', 'Data Mining', 'Scikit-learn', 'Pandas', 'Plotly Dash', 'mlxtend', 'UMAP'],
     image: porto6,
     github: 'https://github.com/Mario-Benedict/data-mining-home-credit-default-risk',
+  },
+  {
+    title: 'CFS Time-Sharing Kernel',
+    categories: ['Backend & Systems'],
+    description:
+      'A CFS-inspired virtual runtime time-sharing scheduler built as a custom Linux 7.0 x86_64 system call (#500), paired with a C11 user-space simulator and a live terminal dashboard. Uses kernel timers and priority weights so high-priority workers get more CPU time without starving lower-priority ones.',
+    tags: ['C', 'Linux Kernel', 'x86_64', 'Syscalls', 'Shell', 'Makefile'],
+    codePreview: {
+      label: 'linux 7.0 / syscall #500',
+      lines: [
+        { prefix: 'SYSCALL', text: 'sys_cfs_timeshare(procs, n, quantum)' },
+        { prefix: 'HIGH', text: 'nice -5   weight 3121' },
+        { prefix: 'NORMAL', text: 'nice  0   weight 1024' },
+        { prefix: 'LOW', text: 'nice +5   weight  335' },
+      ],
+    },
+    github: 'https://github.com/Mario-Benedict/os-timesharing-kernel',
   },
   {
     title: 'DClassics',
@@ -157,7 +174,7 @@ const projects: Project[] = [
   },
   {
     title: 'Note API',
-    categories: ['Backend & API'],
+    categories: ['Backend & Systems'],
     description:
       "A note-taking API written in Go. Create, read, update, delete nothing beyond that. I built it to get a feel for Go's HTTP patterns.",
     tags: ['Go', 'REST API'],
@@ -331,7 +348,7 @@ const Portfolio = ({ id, className }: PortfolioProps) => {
                       {project.codePreview.lines.map((line, lineIndex) => (
                         <div key={lineIndex} className="flex items-center gap-4 py-2">
                           {line.prefix && (
-                            <span className="w-14 shrink-0 text-neutral-400 font-semibold">
+                            <span className="w-16 shrink-0 text-neutral-400 font-semibold">
                               {line.prefix}
                             </span>
                           )}
