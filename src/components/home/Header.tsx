@@ -4,7 +4,7 @@ import BaseProps from '@/types/BaseProps';
 
 import cslx from 'clsx';
 
-import { Briefcase, Home, Mail, User } from 'react-feather';
+import { BookOpen, Briefcase, Home, Mail, User } from 'react-feather';
 import { useEffect, useState } from 'react';
 import useWindowEvent from '@/hooks/useWindowEvent';
 
@@ -55,6 +55,11 @@ const Header = ({ className, id }: HeaderProps) => {
         <a href='#portfolio' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>
           <Briefcase size={15} />
           <span>Portfolio</span>
+        </a>
+
+        <a href='#research' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>
+          <BookOpen size={15} />
+          <span>Research</span>
         </a>
 
         <a href='#contact' className='flex items-center gap-1.5 text-darkgrey hover:text-black transition-colors duration-200'>

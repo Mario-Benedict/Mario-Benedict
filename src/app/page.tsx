@@ -2,6 +2,7 @@ import About from '@/components/home/About';
 import Contact from '@/components/home/Contact';
 import Introduction from '@/components/home/Introduction';
 import Portfolio from '@/components/home/Portfolio';
+import Research from '@/components/home/Research';
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <Introduction id="home" />
       <About id="about" />
       <Portfolio id="portfolio" />
+      <Research id="research" />
       <Contact id="contact" />
     </main>
   );
